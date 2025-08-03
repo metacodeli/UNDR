@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Underrated Tees</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background: black;
+      padding: 10px;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      padding: 20px;
+    }
+
+    .box {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      background: #f9f9f9;
+    }
+
+    .slider img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    select, button {
+      margin: 5px 0;
+      width: 100%;
+      padding: 6px;
+    }
+
+    .price {
+      color: rgb(5, 2, 20);
+      font-weight: bold;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: grey;
+    }
+  </style>
+</head>
+<body>
+
+<<nav style="display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background-color: black; color: white; font-family: 'Urbanist', sans-serif;">
+  <!-- Company Name -->
+  <div style="font-size: 24px; font-weight: bold; letter-spacing: 1px;">
+    UNDR.COLLECTION
+  </div>
+
+  <!-- Navigation Links -->
+  <div style="display: flex; gap: 25px;">
+    <a href="index.html" style="color: white; text-decoration: none; font-size: 16px;">Home</a>
+    <a href="REQUEST.HTML" style="color: white; text-decoration: none; font-size: 16px;">Cart</a>
+    <a href="midlle.html.html" style="color: white; text-decoration: none; font-size: 16px;">Contact Us</a>
+    <a href="validation key.html" style="color: white; text-decoration: none; font-size: 16px;">About US</a>
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- T-Shirt Box -->
+  <div class="box">
+    <div class="slider">
+      <img src="N1.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO1', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+<div class="box">
+    <div class="slider">
+      <img src="N2.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R279.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO2', 279.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N3.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO3', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N4.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO4', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N5.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO5', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N6.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO6', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N7.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO7', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N8.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO8', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N9.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO9', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N10.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO10', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N11.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO11', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N12.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO12', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N13.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">R299.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO13', 299.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <div class="box">
+    <div class="slider">
+      <img src="N14.png" alt="T-shirt" id="img1">
+    </div>
+    <p><span class="price">ALL COULORS AVAILABLE R279.99</span> <span class="old-price">R400</span></p>
+    <select id="size1">
+      <option value="S">Size S</option>
+      <option value="M">Size M</option>
+      <option value="L">Size L</option>
+    </select>
+    <select id="color1">
+      <option value="Black">Black</option>
+      <option value="White">White</option>
+      <option value="Grey">brown</option>
+      <option value="Grey">Blue</option>
+    </select>
+    <button onclick="addToCart('T SHIRT NO14', 279.99, 'tshirt1a.jpg', 'size1', 'color1')">Add to Cart</button>
+  </div>
+  <!-- Copy the above .box block 9 more times for 10 T-shirts, just change id and image name -->
+
+</div>
+
+<script>
+  function addToCart(title, price, image, sizeId, colorId) {
+    const size = document.getElementById(sizeId).value;
+    const color = document.getElementById(colorId).value;
+
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+      title,
+      price,
+      image,
+      size,
+      color
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert("Added to cart!");
+  }
+</script>
+
+</body>
+</html>
